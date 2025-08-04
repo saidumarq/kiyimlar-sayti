@@ -1,0 +1,2 @@
+# kiyimlar-sayti
+uzb
